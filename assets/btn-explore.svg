@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="46" viewBox="0 0 212 46" role="img" aria-label="Explore My Work">
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="pc" x1="0" x2="1"><stop offset="0" stop-color="#F48FB1"/><stop offset="1" stop-color="#5AD0FF"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#5AD0FF" stroke-opacity=".07"/></pattern><linearGradient id="sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity="0.45"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<style>text{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fade{animation:fade 1.2s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.gA{animation:gA 5s steps(1) infinite}
+.gB{animation:gB 5s steps(1) infinite}
+.gM{animation:gM 5s steps(1) infinite}
+@keyframes gA{0%,84%,100%{opacity:0;transform:none}85%{opacity:.9;transform:translate(-4px,1px)}87%{opacity:.9;transform:translate(3px,-2px)}89%{opacity:.7;transform:translate(-2px,0)}91%{opacity:0}}
+@keyframes gB{0%,84%,100%{opacity:0;transform:none}85%{opacity:.9;transform:translate(4px,-1px)}87%{opacity:.9;transform:translate(-3px,2px)}89%{opacity:.7;transform:translate(2px,0)}91%{opacity:0}}
+@keyframes gM{0%,84%,92%,100%{transform:none;opacity:1}86%{transform:translate(1px,0) skewX(-8deg);opacity:.85}88%{transform:translate(-1px,0) skewX(6deg)}90%{opacity:.6}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<path d="M9,1H211V36L202,45H1V10Z" fill="#F48FB1"/><path d="M9,1H211V36L202,45H1V10Z" fill="none" stroke="#F48FB1" stroke-width="1.5" filter="url(#glow)"><animate attributeName="stroke-opacity" values=".45;1;.45" dur="2.6s" begin="0s" repeatCount="indefinite"/></path><clipPath id="bc"><path d="M9,1H211V36L202,45H1V10Z"/></clipPath><g clip-path="url(#bc)"><rect x="-80" y="0" width="70" height="46" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-80;-80;252" keyTimes="0;.45;1" dur="3.2s" begin="0s" repeatCount="indefinite"/></rect></g><rect x="16" y="20.0" width="6" height="6" fill="#0D1117" class="blink"/><text x="32.0" y="27.5" font-size="12" fill="#0D1117" font-weight="800" text-anchor="start" textLength="138.8" lengthAdjust="spacing" >EXPLORE MY WORK</text><path d="M182,29.0L193,18.0M185,18.0H193V26.0" stroke="#0D1117" stroke-width="2" fill="none"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="72" viewBox="0 0 900 72" role="img" aria-label="Authorized testing only: all security testing is done in controlled lab environments or on explicitly authorized systems.">
+<defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><filter id="glow2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="pc" x1="0" x2="1"><stop offset="0" stop-color="#F48FB1"/><stop offset="1" stop-color="#5AD0FF"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#5AD0FF" stroke-opacity=".07"/></pattern><pattern id="hz" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="28" fill="#F48FB1"/><animateTransform attributeName="patternTransform" type="translate" additive="sum" from="0 0" to="28 0" dur="1.2s" repeatCount="indefinite"/></pattern></defs>
+<style>text{font-family:'JetBrains Mono','SF Mono',SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
+.blink{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.up{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fade{animation:fade 1.2s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.gA{animation:gA 5s steps(1) infinite}
+.gB{animation:gB 5s steps(1) infinite}
+.gM{animation:gM 5s steps(1) infinite}
+@keyframes gA{0%,84%,100%{opacity:0;transform:none}85%{opacity:.9;transform:translate(-4px,1px)}87%{opacity:.9;transform:translate(3px,-2px)}89%{opacity:.7;transform:translate(-2px,0)}91%{opacity:0}}
+@keyframes gB{0%,84%,100%{opacity:0;transform:none}85%{opacity:.9;transform:translate(4px,-1px)}87%{opacity:.9;transform:translate(-3px,2px)}89%{opacity:.7;transform:translate(2px,0)}91%{opacity:0}}
+@keyframes gM{0%,84%,92%,100%{transform:none;opacity:1}86%{transform:translate(1px,0) skewX(-8deg);opacity:.85}88%{transform:translate(-1px,0) skewX(6deg)}90%{opacity:.6}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="899" height="71" rx="8" fill="#0D1117" stroke="#F48FB1" stroke-opacity=".6"/><clipPath id="wc"><rect x="1" y="1" width="898" height="70" rx="8"/></clipPath><g clip-path="url(#wc)"><rect x="0" y="0" width="900" height="8" fill="url(#hz)" opacity=".85"/><rect x="0" y="64" width="900" height="8" fill="url(#hz)" opacity=".85"/></g><g class="blink"><path d="M44,22L60,50H28Z" fill="none" stroke="#F48FB1" stroke-width="2.5" stroke-linejoin="round"/><path d="M44,31V41M44,45V46" stroke="#F48FB1" stroke-width="2.5" stroke-linecap="round"/></g><text x="80.0" y="32.0" font-size="13" fill="#F48FB1" font-weight="800" text-anchor="start" textLength="234.4" lengthAdjust="spacing" >AUTHORIZED TESTING ONLY</text><text x="80.0" y="50.0" font-size="10.5" fill="#8B949E" font-weight="500" text-anchor="start" textLength="604.8" lengthAdjust="spacing" >All security testing is done in controlled lab environments or on explicitly authorized systems.</text>
+</svg>
