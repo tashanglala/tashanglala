@@ -1,86 +1,68 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Natasha Nicole Remoto — Frontend Developer, IT Student, Aspiring Cybersecurity Analyst" />
+<img src="./assets/hero.svg" width="100%" alt="Natasha Nicole Remoto: frontend developer, IT student and future cybersecurity analyst. An animated night city where a data packet reaches a tower." />
 
-<a href="https://natasha-portfolio-livid.vercel.app/"><img src="./assets/btn-portfolio.svg" height="46" alt="Portfolio" /></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/natasharemoto/"><img src="./assets/btn-linkedin.svg" height="46" alt="LinkedIn" /></a>&nbsp;&nbsp;
-<a href="https://github.com/tashanglala"><img src="./assets/btn-github.svg" height="46" alt="GitHub" /></a>
+<br/>
+
+<a href="https://natasha-portfolio-livid.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-F48FB1?style=for-the-badge&logo=vercel&logoColor=070B12" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/natasharemoto/"><img src="https://img.shields.io/badge/LINKEDIN-5AD0FF?style=for-the-badge&logo=linkedin&logoColor=070B12" alt="LinkedIn" /></a>
+<a href="https://github.com/tashanglala?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-F9D3DF?style=for-the-badge&logo=github&logoColor=070B12" alt="Repositories" /></a>
 
 </div>
 
 <br/>
 
-<img src="./assets/h-01.svg" width="100%" alt="01 — About Me" />
+## About
 
-I am a fourth-year Information Technology student at Bicol University with an interest in web development, software engineering, and cybersecurity.
+I'm **Natasha Nicole Remoto**, a fourth-year **BS Information Technology** student at **Bicol University**. I build responsive, accessible, and user-centered web experiences, and I'm growing into **cybersecurity** because I want to understand how applications are designed, built, and protected.
 
-I build responsive, accessible, and user-centered digital experiences while developing my understanding of application security, network fundamentals, and secure software development. My goal is to bridge the gap between building technology and protecting it.
+My goal is to bridge the gap between **building technology** and **protecting it**.
 
-<img src="./assets/terminal.svg" width="100%" alt="Terminal: Natasha Nicole Remoto, IT Student at Bicol University. Focus areas: Frontend Development, Application Security, Network Security, Secure Development." />
+- **2nd place**, NASA Space Apps Challenge 2026, with Space Archaeologist
+- **Presented ARGUSPH** to the Polangui LGU and PNP Polangui (December 2026)
+- **3× Dean's Lister**, BS Information Technology, Bicol University
 
-<br/><br/>
+<br/>
 
-<img src="./assets/h-02.svg" width="100%" alt="02 — Tech Stack" />
+## Skills
 
-<img src="./assets/skills.svg" width="100%" alt="Tech stack. Languages: HTML, CSS, JavaScript, Python. Frameworks: React, Tailwind, Node.js, Firebase, MySQL. Tooling: Git, GitHub, VS Code, Linux, Windows. Security: Kali Linux, Bash, Nmap, Burp Suite, DVWA." />
+<img src="./assets/skills.svg" width="100%" alt="Skills shown as chips on a circuit board connected to a core. Frontend: HTML, CSS, JavaScript, React, Tailwind CSS. Security: Kali Linux, Bash, Linux, Nmap, Burp Suite. Backend: Node.js, Firebase, MySQL. Tools: Python, Git, GitHub." />
 
-<br/><br/>
+<br/>
 
-<img src="./assets/h-03.svg" width="100%" alt="03 — Projects" />
+## Projects
 
-A collection of applications, digital experiences, and technical experiments built with an emphasis on functionality, usability, and continuous learning.
+<img src="./assets/projects.svg" width="100%" alt="Three project case files: ARGUSPH, Space Archaeologist, and TSA External Envoys." />
 
 <table>
-  <tr>
-    <td width="33%"><a href="https://github.com/tashanglala?tab=repositories"><img src="./assets/project-1.svg" width="100%" alt="Community and Information Systems: web-based platforms designed to streamline reporting, information management, and community engagement." /></a></td>
-    <td width="33%"><a href="https://github.com/tashanglala?tab=repositories"><img src="./assets/project-2.svg" width="100%" alt="Web Applications and Digital Experiences: responsive websites, organizational platforms, and interactive interfaces designed around real user needs." /></a></td>
-    <td width="33%"><a href="https://github.com/tashanglala?tab=repositories"><img src="./assets/project-3.svg" width="100%" alt="Security and Technical Laboratories: hands-on experiments exploring application vulnerabilities, networking, Linux environments, and secure development." /></a></td>
-  </tr>
+  <tr><th align="left">Project</th><th align="left">What it is</th><th align="left">Links</th></tr>
+  <tr><td><b>ARGUSPH</b></td><td>Crime reporting and interagency coordination platform for PNP Polangui (capstone)</td><td><a href="https://argusph.vercel.app/pages/login.html">Live</a></td></tr>
+  <tr><td><b>Space Archaeologist</b></td><td>NASA Space Apps 2026, 2nd place. A game that teaches real space history</td><td><a href="https://space-archaeologist-theta.vercel.app/">Live</a></td></tr>
+  <tr><td><b>TSA External Envoys</b></td><td>Member and partner platform with roster-checked sign-in and admin tools</td><td><a href="https://tsa-external-envoys.vercel.app/">Live</a></td></tr>
+  <tr><td><b>TSA Community</b></td><td>Responsive community platform for TSA members</td><td><a href="https://tsa-community.vercel.app/">Live</a></td></tr>
+  <tr><td><b>Student Resource Hub</b></td><td>Academic resources and student digital services in one place</td><td><a href="https://student-resource-hub-9960d.web.app/index.html">Live</a></td></tr>
 </table>
 
-<div align="center">
-<a href="https://github.com/tashanglala?tab=repositories"><img src="./assets/btn-repos.svg" height="46" alt="View all repositories" /></a>
-</div>
-
-<br/>
-
-<img src="./assets/h-04.svg" width="100%" alt="04 — Cybersecurity" />
-
-<img src="./assets/radar.svg" width="100%" alt="Cybersecurity learning targets. Application Security: XSS, CSRF, authentication and authorization. Security Testing: Burp Suite, DVWA, vulnerability assessment. Network Security: TCP/IP, Nmap, firewalls, network services. Operating Systems: Linux, Windows, permissions and access control. Secure Development: input validation, secure coding, data protection." />
-
-<img src="./assets/notice.svg" width="100%" alt="Authorized testing only: all security testing is done in controlled lab environments or on explicitly authorized systems." />
-
-<br/><br/>
-
-<img src="./assets/h-05.svg" width="100%" alt="05 — GitHub Activity" />
+<sub><i>I practice security testing only in my own lab environments or on systems where I have permission.</i></sub>
 
 <div align="center">
 
-<img width="70%" src="https://streak-stats.demolab.com?user=tashanglala&hide_border=true&background=0D1117&stroke=30363D&ring=F48FB1&fire=F48FB1&currStreakNum=F9D3DF&sideNums=C9D1D9&currStreakLabel=F48FB1&sideLabels=8B949E&dates=8B949E" alt="GitHub contribution streak" />
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tashanglala&bg_color=0D1117&color=F48FB1&line=F48FB1&point=5AD0FF&area=true&hide_border=true" alt="GitHub activity graph" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tashanglala/tashanglala/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tashanglala/tashanglala/output/github-contribution-grid-snake.svg" />
-  <img width="100%" alt="GitHub contribution animation" src="https://raw.githubusercontent.com/tashanglala/tashanglala/output/github-contribution-grid-snake-dark.svg" />
-</picture>
+<a href="https://natasha-portfolio-livid.vercel.app/"><img src="https://img.shields.io/badge/SEE%20ALL%20PROJECTS%20ON%20MY%20PORTFOLIO-F48FB1?style=for-the-badge&logo=vercel&logoColor=070B12" alt="See all projects on my portfolio" /></a>
 
 </div>
 
 <br/>
 
+## Contribution city
+
+<img src="./assets/city.svg" width="100%" alt="Contribution city: each week of the last 12 months is a building whose height shows how much I contributed." />
+
+<br/>
+
 <div align="center">
 
-<img src="./assets/signoff.svg" width="100%" alt="Building with purpose. Learning without limits. Open to collaboration, professional opportunities, and meaningful projects in technology." />
+### Let's build something meaningful.
 
-<a href="https://natasha-portfolio-livid.vercel.app/"><img src="./assets/btn-explore.svg" height="46" alt="Explore my work" /></a>&nbsp;&nbsp;
-<a href="https://www.linkedin.com/in/natasharemoto/"><img src="./assets/btn-connect.svg" height="46" alt="Let's connect" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=tashanglala&style=flat-square&color=F48FB1&label=Profile+Views" alt="Profile views" />
-
-<img src="./assets/skyline.svg" width="100%" alt="Night city skyline" />
+<a href="https://www.linkedin.com/in/natasharemoto/"><img src="https://img.shields.io/badge/LET'S%20CONNECT-5AD0FF?style=for-the-badge&logo=linkedin&logoColor=070B12" alt="Let's connect on LinkedIn" /></a>
 
 </div>
